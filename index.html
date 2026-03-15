@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deepak Choudhary Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:white;
+color:#0f172a;
+}
+
+/* NAVBAR */
+
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#2563eb;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+/* DP */
+
+.dp{
+position:fixed;
+top:150px;
+right:100px;
+}
+
+.dp img{
+width:300px;
+height:300px;
+border-radius:50%;
+border:4px solid #2563eb;
+object-fit:cover;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+opacity:0;
+transform:translateY(80px);
+animation:slideUp 2s forwards;
+}
+
+.hero span{
+color:#2563eb;
+}
+
+.hero p{
+font-size:20px;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px;
+opacity:0;
+transform:translateY(60px);
+transition:all 1s ease;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h2{
+color:#2563eb;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#f1f5f9;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* CONTACT */
+
+section{
+padding:80px;
+text-align:center;
+}.contact a{
+display:block;
+margin-top:10px;
+color:#2563eb;
+text-decoration:none;
+}
+
+/* NAME ANIMATION */
+
+@keyframes slideUp{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Deepak</h2>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#research">Research</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+
+<div class="dp">
+<img src="6113 (3).jpg">
+</div>
+
+
+<div class="hero">
+
+<h1>Hello I'm <span>Deepak Choudhary</span></h1>
+
+<p>Software Engineer | AI ML Researcher</p>
+
+<a class="resume-btn" href="resume.pdf" target="_blank">Download Resume</a>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello, I am <b>Deepak Choudhary</b>, a passionate Software Engineer and
+technology enthusiast with a strong background in Computer Science.
+I have completed my Master of Computer Applications (MCA) and I am
+deeply interested in Artificial Intelligence, Machine Learning,
+and advanced computing technologies.
+
+I enjoy building software solutions, exploring new technologies,
+and solving real-world problems using programming and data-driven
+approaches. My technical interests include web development,
+machine learning, data analysis, and research in emerging
+technologies.
+
+Currently, I am focusing on developing my skills in AI and
+Machine Learning while also working on projects that combine
+software engineering and intelligent systems. I am also
+interested in contributing to research and publishing research
+papers in interdisciplinary areas that connect computer science,
+science, and innovation.
+
+My long-term goal is to pursue a PhD in Computer Science and
+contribute to impactful research in Artificial Intelligence,
+advanced computing, and scientific discovery.
+</p>
+
+</section>
+</section>
+<section id="research-interest">
+
+<h2>Research Interests Area</h2>
+
+<ul class="research-list">
+
+<li>Artificial Intelligence</li>
+<li>Machine Learning</li>
+<li>Data Science</li>
+<li>Scientific Computing</li>
+<li>Extraterrestrial Intelligence Research</li>
+
+</ul>
+
+</section>
+
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>Personal portfolio created using HTML CSS JavaScript.</p>
+
+<div class="project-links">
+
+<a href="https://github.com/yourusername/portfolio" target="_blank">GitHub</a>
+
+<a href="https://yourdemo.com" target="_blank">Live Demo</a>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>Machine Learning Model</h3>
+
+<p>Prediction model built using Python and ML algorithms.</p>
+
+<div class="project-links">
+
+<a href="https://github.com/yourusername/ml-project" target="_blank">GitHub</a>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+
+</div>
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>Personal portfolio created using HTML CSS JavaScript.</p>
+
+<div class="project-links">
+
+<a href="https://github.com/yourusername/portfolio" target="_blank">GitHub</a>
+
+<a href="https://yourdemo.com" target="_blank">Live Demo</a>
+
+</div>
+
+
+
+</div>
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>Personal portfolio created using HTML CSS JavaScript.</p>
+
+<div class="project-links">
+
+<a href="https://github.com/yourusername/portfolio" target="_blank">GitHub</a>
+
+<a href="https://yourdemo.com" target="_blank">Live Demo</a>
+
+</div>
+
+</section>
+
+
+<section id="research">
+
+<h2>Published Research Papers</h2>
+
+<div class="card">
+
+<h3>Artificial Intelligence in Scientific Research</h3>
+
+<p>Status: Working Paper</p>
+<a href="https://yourdemo.com" target="_blank">paper link</a>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h3>Machine Learning for Data Prediction</h3>
+
+<p>Status: Draft</p>
+<a href="https://yourdemo.com" target="_blank">paper link</a>
+
+</div>
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>Programming</h3>
+<p>Python, Java, C++</p>
+</div>
+
+<div class="card">
+<h3>AI / Machine Learning</h3>
+<p>TensorFlow, Scikit-learn, Pandas</p>
+</div>
+
+<div class="card">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript</p>
+</div>
+
+<div class="card">
+<h3>Tools</h3>
+<p>Git, Linux, Docker</p>
+</div>
+
+</div>
+
+</section>
+<section id="experience">
+
+<h2>Experience</h2>
+
+<div class="card">
+
+<h3> Research Work</h3>
+
+<p>
+Working on Artificial Intelligence and Machine Learning research
+projects focused on data prediction and scientific analysis.
+</p>
+
+</div>
+<div class="card">
+
+<h3>Research Work</h3>
+
+<p>
+Working on Artificial Intelligence and Machine Learning research
+projects focused on data prediction and scientific analysis.
+</p>
+
+</div>
+<div class="card">
+
+<h3>Research Work</h3>
+
+<p>
+Working on Artificial Intelligence and Machine Learning research
+projects focused on data prediction and scientific analysis.
+</p>
+
+</div>
+
+</section>
+<section id="contact">
+
+
+<h1>Contact</h1>
+
+<div class="contact">
+
+<a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+
+<a href="https://github.com/Deepak2608" target="_blank">GitHub</a>
+
+<a href="mailto:yourmail@gmail.com">Email</a>
+
+<a href="https://scholar.google.com" target="_blank">Google Scholar</a>
+
+</div>
+
+
+
+
+<script>
+
+/* SCROLL ANIMATION */
+
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+
+sections.forEach(section => {
+
+const sectionTop = section.getBoundingClientRect().top;
+
+if(sectionTop < window.innerHeight - 100){
+section.classList.add("show");
+}
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>
+<head>
+
+<title>Deepak Portfolio</title>
+
+<style>
+
+/* Tumhara existing CSS yaha hoga */
+
+.dp{
+position:absolute;
+top:160px;
+right:80px;
+}
+
+/* 👇 Iske baad tum naya contact CSS add kar sakte ho */
+
+.contact{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.contact a{
+text-decoration:none;
+color:#2563eb;
+font-size:20px;
+font-weight:bold;
+padding:10px 20px;
+border:2px solid #2563eb;
+border-radius:8px;
+transition:0.4s;
+opacity:0;
+transform:translateY(40px);
+animation:contactSlide 1s forwards;
+}
+
+.contact a:hover{
+background:#2563eb;
+color:white;
+transform:scale(1.1);
+}
+
+@keyframes contactSlide{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>

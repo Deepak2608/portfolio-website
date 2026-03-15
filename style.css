@@ -1,0 +1,40 @@
+.dp{
+position:absolute;
+top:160px;   /* neeche lane ke liye */
+right:80px;
+}
+
+.dp img{
+width:200px;   /* image badi karne ke liye */
+height:200px;
+border-radius:50%;
+border:5px solid #2563eb;
+object-fit:cover;
+box-shadow:0 0 25px rgba(37,99,235,0.6);
+transition:0.3s;
+}
+
+.dp img:hover{
+transform:scale(1.05);
+}
+.research-list{
+list-style:none;
+padding:0;
+}
+
+.research-list li{
+background:#f1f5f9;
+margin:10px 0;
+padding:12px;
+border-radius:8px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+section{
+padding:80px;
+text-align:center;
+}
